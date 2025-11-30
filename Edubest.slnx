@@ -1,0 +1,17 @@
+<Solution>
+  <Project Path="Edubest.Admin.Api/Edubest.Admin.Api.csproj" />
+  <Project Path="Edubest.Admin.FrontEnd/Edubest.Admin.FrontEnd.csproj" />
+  <Project Path="Edubest.Parent.Api/Edubest.Parent.Api.csproj" />
+  <Project Path="Edubest.Parent.FrontEnd/Edubest.Parent.FrontEnd.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="Edubest.Student.Api/Edubest.Student.Api.csproj" />
+  <Project Path="Edubest.Student.FrontEnd/Edubest.Student.FrontEnd.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="Edubest.Teacher.Api/Edubest.Teacher.Api.csproj" />
+  <Project Path="Edubest.Teacher.FrontEnd/Edubest.Teacher.FrontEnd.csproj" />
+  <Project Path="Edubest/Edubest.Host.csproj" />
+</Solution>

@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <Sdk Name="Aspire.AppHost.Sdk" Version="9.5.0" />
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UserSecretsId>81ecb45b-d4b8-4f0c-8ba6-f7c36fd46978</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Aspire.Hosting.AppHost" Version="13.0.1" />
+    <PackageReference Include="Aspire.Hosting.NodeJs" Version="9.5.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Edubest.Admin.Api\Edubest.Admin.Api.csproj" />
+    <ProjectReference Include="..\Edubest.Admin.FrontEnd\Edubest.Admin.FrontEnd.csproj" />
+    <ProjectReference Include="..\Edubest.Parent.Api\Edubest.Parent.Api.csproj" />
+    <ProjectReference Include="..\Edubest.Parent.FrontEnd\Edubest.Parent.FrontEnd.esproj" />
+    <ProjectReference Include="..\Edubest.Student.Api\Edubest.Student.Api.csproj" />
+    <ProjectReference Include="..\Edubest.Student.FrontEnd\Edubest.Student.FrontEnd.esproj" />
+    <ProjectReference Include="..\Edubest.Teacher.Api\Edubest.Teacher.Api.csproj" />
+    <ProjectReference Include="..\Edubest.Teacher.FrontEnd\Edubest.Teacher.FrontEnd.csproj" />
+  </ItemGroup>
+
+</Project>

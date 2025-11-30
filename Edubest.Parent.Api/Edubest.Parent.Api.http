@@ -1,0 +1,6 @@
+@Edubest.Parent.Api_HostAddress = http://localhost:5034
+
+GET {{Edubest.Parent.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
